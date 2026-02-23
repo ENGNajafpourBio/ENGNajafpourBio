@@ -11,12 +11,14 @@
 ---
 
 ### 🧬 About Me
-I specialize in the intersection of **Human Movement Science** and **Artificial Intelligence**. My work focuses on creating high-fidelity simulations and predictive models to solve complex biomechanical challenges.
 
-- 🔭 **Current Focus:** Integrating Neural Networks with OpenSim for real-time movement analysis.
-- 💻 **Expertise:** Biomechanical Modeling, Finite Element Analysis (FEA), and Deep Learning.
-- 🌍 **Goal:** Collaborative projects with global research labs and MedTech companies.
+I am a **Biomechanical Engineer** dedicated to bridging the gap between human kinetic data and actionable AI insights. My core focus is developing **high-fidelity musculoskeletal models** that don't just simulate movement but predict it with surgical precision.
 
+By integrating **OpenSim’s** physics-based environment with **Neural Networks**, I help research labs and MedTech firms optimize prosthetic designs, enhance athletic performance, and automate clinical gait analysis. 
+
+- ⚡ **The Problem I Solve:** Reducing the computational cost of complex biomechanical simulations without sacrificing bio-accuracy.
+- 🎯 **Current Objective:** Engineering robust FEA workflows in **COMSOL** to analyze stress distribution in orthopedic implants.
+- 💡 **Belief:** I believe the future of rehabilitation lies in **Digital Twins**—and I’m building the framework for it.
 ---
 
 ### 🛠️ Tech Stack & Tools
