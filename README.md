@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi there, I'm Mohammad Najafpour 👋 
+### Biomechanical Engineer | AI & ML Specialist
 
-<!--
-**ENGNajafpourBio/ENGNajafpourBio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="left">
+ <img src="https://img.shields.io/badge/MATLAB-orange?style=for-the-badge&logo=mathworks&logoColor=white" />
+ <img src="https://img.shields.io/badge/OpenSim-blue?style=for-the-badge&logo=openscience&logoColor=white" />
+ <img src="https://img.shields.io/badge/COMSOL-red?style=for-the-badge&logo=comsol&logoColor=white" />
+ <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧬 About Me
+I specialize in the intersection of **Human Movement Science** and **Artificial Intelligence**. My work focuses on creating high-fidelity simulations and predictive models to solve complex biomechanical challenges.
+
+- 🔭 **Current Focus:** Integrating Neural Networks with OpenSim for real-time movement analysis.
+- 💻 **Expertise:** Biomechanical Modeling, Finite Element Analysis (FEA), and Deep Learning.
+- 🌍 **Goal:** Collaborative projects with global research labs and MedTech companies.
+
+---
+
+### 🛠️ Tech Stack & Tools
+- **Simulation:** OpenSim, COMSOL Multiphysics, AnyBody.
+- **Programming:** MATLAB, Python (PyTorch, TensorFlow).
+- **Modeling:** SolidWorks, Mimics.
+
+---
+
+### 📫 Connect with Me
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ENGNajafpourBio)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN_ID)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohammad.najafpour1818@gmail.com)
+
+---
+
+### 📊 GitHub Stats
+![Mohammad's GitHub stats](https://github-readme-stats.vercel.app/api?username=ENGNajafpourBio&show_icons=true&theme=tokyonight)
